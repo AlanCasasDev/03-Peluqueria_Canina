@@ -1,0 +1,15 @@
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\igu\CargarDatos.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\igu\EditarDatos.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\igu\Principal.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\igu\VerDatos.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\logica\ControladoraLogica.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\logica\entidades\Dueno.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\logica\entidades\Mascota.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\logica\Main.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\persistencia\ControladoraPersistencia.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\persistencia\DAO\DuenoJpaController.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\persistencia\DAO\exceptions\IllegalOrphanException.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\persistencia\DAO\exceptions\NonexistentEntityException.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\persistencia\DAO\exceptions\PreexistingEntityException.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\persistencia\DAO\exceptions\RollbackFailureException.java
+E:\Programacion\Proyectos\Java\TodoCode\PeluqueriaCanina\src\main\java\alancasas\peluqueriacanina\persistencia\DAO\MascotaJpaController.java
